@@ -1,0 +1,5 @@
+asd:22
+efe:1
+Mehmet:33
+mehmet:29
+es:20
